@@ -8,6 +8,8 @@ import Footer from './components/Footer'
 import CategoriesList from './components/CategoriesList'
 import CourseList from './components/CourseList'
 import PageHeading from './components/PageHeading'
+import courses from "./data/courses"
+import PopularCourses from './components/PopularCourses'
 
 function App() {
   return  (
@@ -15,8 +17,12 @@ function App() {
     <Header/>
     <main>
       <PageHeading />
-      <CategoriesList />
-      <CourseList />
+      <PopularCourses courses={courses} />
+      <section id="koolitused">
+          <h2>Kõik koolitused</h2>
+          <CategoriesList />
+          <CourseList courses={courses} />
+      </section>
     </main>
     <Footer />
     </>
