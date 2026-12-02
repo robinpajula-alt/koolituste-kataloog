@@ -2,8 +2,9 @@ import Navigation from "./Navigation"
 function Header() {
     return (
         <header>
-            <h1>Õpikeskus</h1>
+            <h2>Õpikeskus</h2>
             <Navigation />
         </header>
     )
 }
+export default Header
